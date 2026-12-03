@@ -1,0 +1,9 @@
+Strategy,PR_AUC,ROC_AUC,F2@0.5,Recall@0.5,Opt_Thr,F2@Opt,Recall@Opt,Prec@Opt,Brier
+LogReg - Unweighted (Default),0.2184,0.7614,0.0279,0.0225,0.08,0.3651,0.4764,0.1888,0.0463
+LogReg - Cost-Sensitive (Balanced),0.2164,0.7675,0.334,0.6803,0.68,0.3758,0.4861,0.197,0.2141
+LogReg - Random Undersampling,0.2141,0.7658,0.3426,0.382,0.41,0.3706,0.471,0.2,0.0881
+LogReg - SMOTE Oversampling,0.2198,0.7646,0.3481,0.3852,0.4,0.371,0.4775,0.1961,0.0887
+XGBoost - Unweighted (Default),0.3033,0.7949,0.108,0.0891,0.07,0.4052,0.5719,0.1871,0.0438
+XGBoost - Cost-Sensitive (spw),0.2941,0.7867,0.3661,0.6459,0.6,0.3934,0.5451,0.1861,0.1757
+XGBoost - Random Undersampling,0.2818,0.7892,0.3817,0.4474,0.39,0.3981,0.5397,0.1943,0.0883
+XGBoost - SMOTE Oversampling,0.2688,0.7794,0.1908,0.1663,0.21,0.3749,0.4399,0.2356,0.0484
